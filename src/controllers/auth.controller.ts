@@ -1,5 +1,5 @@
 import type { Request, Response } from "express";
-import User from "../models/user.model";
+import User from "../models/user.model.ts";
 
 export const register = async (req: Request, res: Response) => {
     try {
