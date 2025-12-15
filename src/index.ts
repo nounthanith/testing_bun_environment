@@ -3,6 +3,7 @@ import connectDB from "./configs/db";
 
 const PORT = process.env.PORT || 3000;
 
+
 (async () => {
   await connectDB();
 
